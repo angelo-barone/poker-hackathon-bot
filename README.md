@@ -1,6 +1,6 @@
 # Poker bot
 
-A bot that plays heads up No Limit Texas Hold'em, written solo in Python for the IEEE uOttawa x Larus Poker Bot Hackathon on November 21, 2026.
+A bot that plays heads up No Limit Texas Hold'em, a solo entry in Python for the IEEE uOttawa x Larus Poker Bot Hackathon on November 21, 2026.
 
 **Result:** 1st of 21 in the round robin qualification, 2nd overall after the final, and the Best Exploitative Strategy prize.
 
@@ -72,6 +72,6 @@ Five later ideas didn't pass and were left out. [`CHANGELOG.md`](CHANGELOG.md) h
 
 ## Credits
 
-I set the strategy and the testing plan and decided what stayed in the bot. Claude Code helped write the code.
+Solo entry, built in one day. I set up one Claude chat to research and plan with me, and it directed Claude Code to build the bot.
 
 The game engine, sandbox and starter kit come from the organizers and are built on [Full House Engine](https://github.com/uzlez/fullhouse-engine) (MIT). Two practice opponent sets carry their own notices in `sparring/`. See [`LICENSE`](LICENSE).
