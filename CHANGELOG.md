@@ -39,7 +39,7 @@ A deep stack needs a stronger hand to go in, except against a proven maniac.
 | earlyshover / overbet_bluffer (big-bet bluffs) | 71.8% / 58.0% | 66.2% / 56.2% |
 
 Reliability: 0 crashes, 0 timeouts, 0 corrected actions over 1,135,101 decisions. Slowest 95 ms.
-Promoted by Angelo's decision: it did not pass the "target matchups must go up" test (threebettor +1.2,
+Promoted: it did not pass the "target matchups must go up" test (threebettor +1.2,
 stealer +0.6, maniac 0.0, gto_charts +3.8, all inside noise), but it scored higher overall and held up
 on the robustness check.
 
