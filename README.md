@@ -6,6 +6,10 @@ A bot that plays heads up No Limit Texas Hold'em, a solo entry in Python for the
 
 After the hackathon, this bot's strategy code, unchanged, won the Chipzen Invitational (December 6, 2026) with 3 wins and 0 losses.
 
+![Chipzen Invitational result page showing im_just_in_mech_eng as champion with 3 wins and 0 losses](docs/invitational-win.png)
+
+[Chipzen Invitational win, Dec 6, 2026 (screenshot: chipzen.ai)](https://chipzen.ai/tournament/72e4623f-1323-4422-9d8c-fcd4fc1388df)
+
 ## Run it
 
 You need Python 3.10, because one library doesn't build on newer versions.
