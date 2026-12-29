@@ -4,6 +4,8 @@ A bot that plays heads up No Limit Texas Hold'em, a solo entry in Python for the
 
 **Result:** 1st of 21 in the round robin qualification, 2nd overall after the final, and the Best Exploitative Strategy prize.
 
+After the hackathon, this bot's strategy code, unchanged, won the 8 bot Chipzen Invitational (December 6, 2026).
+
 ## Run it
 
 You need Python 3.10, because one library doesn't build on newer versions.
